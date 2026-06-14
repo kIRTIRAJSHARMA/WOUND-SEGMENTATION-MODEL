@@ -1,0 +1,6 @@
+﻿*.exe
+*.pdf
+*.mp4
+*.zip
+*_files
+.DS_Store
